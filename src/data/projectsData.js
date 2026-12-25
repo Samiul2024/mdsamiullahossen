@@ -2,6 +2,54 @@ export const projects = [
   {
     id: 1,
 
+    name: "SamNex",
+
+    category: "Web Agency Management Platform",
+
+    description:
+      "A full-stack platform that runs a web agency end to end: a public site with products and licensing, lead and client management, quotations, invoices with manual payment tracking, a referral and commission program, 20-minute session booking, team onboarding, and an admin dashboard with role-based access and reports.",
+
+    liveLink: "https://samnex.vercel.app/",
+
+    techStack: [
+      "React",
+      "Vite",
+      "TailwindCSS",
+      "React Router",
+      "Node.js",
+      "Express.js",
+      "MongoDB Atlas",
+      "Mongoose",
+      "JWT Authentication",
+      "Zod Validation",
+      "Socket.io",
+      "Cloudinary",
+      "Nodemailer",
+      "PDFKit",
+      "Vercel",
+      "Render",
+    ],
+
+    features: [
+      "Public agency website with product catalog",
+      "Software products with packages and license keys",
+      "Lead, client and quotation management",
+      "Invoices with manual (cash) payment tracking",
+      "Stackable promo codes with server-side validation",
+      "Referral program with automatic commissions",
+      "20-minute session booking with admin scheduling",
+      "Team onboarding checklist and invitation letters (PDF and email)",
+      "Public team and careers pages with testimonials",
+      "Role-based access control (5 roles, permission-based)",
+      "Admin dashboard with reports and CSV export",
+      "Real-time admin chat",
+      "Mobile-friendly responsive dashboard",
+    ],
+  },
+
+  {
+    id: 4,
+
     name: "SamShift",
 
     category: "Parcel Delivery & Logistics System",
@@ -52,91 +100,7 @@ export const projects = [
   },
 
   {
-    id: 2,
-
-    name: "SamNex",
-
-    category: "AI-Assisted Software Agency Platform",
-
-    description:
-      "A premium full-stack AI-assisted software agency platform built for showcasing projects, client onboarding, service selling, booking consultations, project management, analytics, and scalable agency operations.",
-
-    liveLink: "https://samnex.vercel.app/",
-
-    techStack: [
-      "React",
-      "Vite",
-      "TailwindCSS",
-      "Framer Motion",
-      "React Router",
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "JWT Authentication",
-      "Socket.io",
-      "Cloudinary",
-      "Nodemailer",
-      "SEO Optimization",
-      "Google Indexing",
-      "Vercel",
-    ],
-
-    features: [
-      "Premium agency landing page",
-      "Project showcase system",
-      "Service selling system",
-      "Booking & consultation forms",
-      "Real-time client communication",
-      "Admin dashboard",
-      "Project management workflow",
-      "Analytics dashboard",
-      "SEO optimized architecture",
-      "Google indexing ready",
-      "Responsive mobile-first design",
-      "Scalable MERN architecture",
-      "Future AI integration ready",
-    ],
-  },
-
-  {
     id: 3,
-
-    name: "AamBari",
-
-    category: "Mango Business Platform",
-
-    description:
-      "A modern SEO-optimized mango business platform for selling fresh chemical-free mangoes directly from Satkhira gardens across Bangladesh.",
-
-    liveLink: "https://aam-bari.vercel.app/",
-
-    techStack: [
-      "React",
-      "Vite",
-      "TailwindCSS",
-      "React Router",
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "Vercel",
-      "Framer Motion",
-      "SEO Optimization",
-    ],
-
-    features: [
-      "Responsive business landing page",
-      "SEO-ready architecture",
-      "Facebook Reel embed gallery",
-      "Fullscreen image preview",
-      "WhatsApp ordering integration",
-      "Messenger chat integration",
-      "Mobile-first design",
-      "Smooth animations",
-    ],
-  },
-
-  {
-    id: 4,
 
     name: "Bongsho",
 
@@ -173,7 +137,100 @@ export const projects = [
   },
 
   {
-    id: 5,
+    id: 2,
+
+    name: "BLCZAA",
+
+    category: "Alumni Association Platform",
+
+    aiAssisted: true,
+
+    description:
+      "A production alumni platform for the Zoology Department Alumni Association of Govt. Brajalal College, Khulna: member registration with admin approval, searchable directory with privacy controls, events and a reunion registration system with bKash/Nagad transaction verification and QR-secured ID cards, posts and moments, and a bulk member import from Excel or Google Sheets. Built with AI assistance (Claude) and designed to be white-labelled for other departments and universities.",
+
+    liveLink: "https://zoology-alumni-association.vercel.app/",
+
+    techStack: [
+      "React 18",
+      "Vite",
+      "TailwindCSS",
+      "TanStack Query",
+      "React Hook Form",
+      "Zod Validation",
+      "Axios",
+      "Node.js",
+      "Express.js",
+      "MongoDB Atlas",
+      "Mongoose",
+      "Firebase Authentication",
+      "Firebase Admin SDK",
+      "Cloudinary",
+      "Nodemailer",
+      "Helmet & CORS",
+      "Rate Limiting",
+      "Vercel",
+      "Render",
+      "SEO Optimization",
+    ],
+
+    features: [
+      "Member registration with admin approval and correction workflow",
+      "Role-based access (member, admin, super admin) read from the database",
+      "Searchable alumni directory with batch, district and blood group filters",
+      "Member privacy controls and unique alumni IDs (AID)",
+      "Events with RSVP and reunion registration",
+      "bKash and Nagad payment with transaction ID verification",
+      "Bulk verification and payment statement matching for admins",
+      "QR-secured reunion ID cards drawn in the browser (nothing stored)",
+      "Gate check-in and CSV export",
+      "Member import from Excel (.xlsx) or Google Sheets with auto-matching on sign-up",
+      "Posts, moments, spotlight and committee pages",
+      "In-app help centre for members, admins and super admins",
+      "Audit log and free-tier usage limits",
+      "Free-tier reliability: health checks, retries and wake-up banner",
+      "AI-assisted development (Claude)",
+    ],
+  },
+
+  {
+    id: 6,
+
+    name: "AamBari",
+
+    category: "Mango Business Platform",
+
+    description:
+      "A modern SEO-optimized mango business platform for selling fresh chemical-free mangoes directly from Satkhira gardens across Bangladesh.",
+
+    liveLink: "https://aam-bari.vercel.app/",
+
+    techStack: [
+      "React",
+      "Vite",
+      "TailwindCSS",
+      "React Router",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Vercel",
+      "Framer Motion",
+      "SEO Optimization",
+    ],
+
+    features: [
+      "Responsive business landing page",
+      "SEO-ready architecture",
+      "Facebook Reel embed gallery",
+      "Fullscreen image preview",
+      "WhatsApp ordering integration",
+      "Messenger chat integration",
+      "Mobile-first design",
+      "Smooth animations",
+    ],
+  },
+
+  {
+    id: 7,
 
     name: "Sam Cafe",
 
@@ -208,7 +265,7 @@ export const projects = [
   },
 
   {
-    id: 6,
+    id: 8,
 
     name: "Mithu Vaier Shahi Chatpati & Fuska",
 
@@ -254,7 +311,7 @@ export const projects = [
   },
 
   {
-    id: 7,
+    id: 9,
 
     name: "CareerCode",
 
@@ -297,7 +354,7 @@ export const projects = [
   },
 
   {
-    id: 8,
+    id: 10,
 
     name: "Coffee Store App",
 
@@ -325,7 +382,7 @@ export const projects = [
   },
 
   {
-    id: 9,
+    id: 11,
 
     name: "Study Tracker App",
 
@@ -350,7 +407,7 @@ export const projects = [
   },
 
   {
-    id: 10,
+    id: 12,
 
     name: "Awake Me",
 
@@ -373,7 +430,7 @@ export const projects = [
   },
 
   {
-    id: 11,
+    id: 13,
 
     name: "Bills Payment & Management",
 
@@ -404,7 +461,7 @@ export const projects = [
   },
 
   {
-    id: 12,
+    id: 14,
 
     name: "The Dragon News Portal",
 
@@ -434,7 +491,7 @@ export const projects = [
   },
 
   {
-    id: 13,
+    id: 15,
 
     name: "Lawyer Booking App",
 
