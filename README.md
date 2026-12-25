@@ -1,5 +1,5 @@
 # Md. Samiulla Hossen  
-### Front-End Developer | MERN Stack Enthusiast
+### MERN Stack Developer | Tech Enthusiast
 
 🌐 **Live Portfolio:** https://mdsamiullahossen.vercel.app/  
 🐙 **GitHub:** https://github.com/Samiul2024  

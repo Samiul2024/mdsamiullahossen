@@ -51,8 +51,7 @@ export default function About() {
         <h4 className="text-xs mt-1">I'm</h4>
         <h3 className="text-2xl font-semibold mt-2">MD. Samiulla Hossen</h3>
         <p className="mt-3 text-gray-700 max-w-2xl mx-auto">
-          MERN Stack Front-End Developer passionate about building fast,
-          accessible, and beautiful web applications.
+          MERN Stack Developer passionate about building impactful, fast, accessible, and beautiful web applications.
         </p>
       </div>
 
